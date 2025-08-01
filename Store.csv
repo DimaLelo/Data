@@ -1,0 +1,201 @@
+store_id,store_name,city,state,zip_code,manager,phone,square_feet
+1,Digital Hub Center,Houston,TX,44279,,374.645.3031,4559
+2,ElectroWorld Plaza,Jacksonville,FL,30305,Lisa Garcia,549-594-2414,7562
+3,ElectroWorld Center,SAN ANTONIO,TX,29980,Sarah Davis,(746) 461-3013,5949
+4,TechMart Downtown,Jacksonville,FL,85450,Lisl Wilson,335-843-6931,4158
+5,Digital Hub Downtown,San Francisco,CA,58207,Robert Lee,715-853-2011,7182
+6,Circuit Plus Store,Dallas,TX,32534,John Rodriguez,360-682-2176,4239
+7,ElectroWorld Mall,Fort Worth,TX,50219,John Brown,8728334471,7003
+8,TechMart Mall,INdIaNAPOlis,IN,29850,Robert Rodriguez,(362) 662-5054,4997
+9,Gadget Galaxy Mall,PHOENIX,AZ,68828,Maria Martinez,649-498-8117,5750
+10,Byte Bazaar Store,Indianapolis,IN,26203,Amanda Wilson,980.594.9805,6656
+11,Byte Bazaar Plaza,CHARLOTTE,NC,86489,Mike Taylor,496.474.4176,3597
+12,Gadget Galaxy Center,San Antonio,TX,55426,Maria Brown,945-968-7607,6349
+13,Digital Hub Store,Indianapolis,IN,10599,Lisa Davis,,6597
+14,ElectroWorld Mall,Indianapolis,IN,14161,Jennifer Johnson,606-326-4381,3879
+15,Gadget Galaxy Store,San Francisco,CA,11941,Lisa Davis,5092424397,7543
+16,ElectroWorld Mall,Seattle,WA,36175,Sarah Garcia,8809452570,7195
+17,TechMart Center,New York,NY,62797,David Lee,211.361.5088,6468
+18,Tech Central Downtown,Phoenix,AZ,25628,Amanda Davis,7127416986,4588
+19,TechMart Plaza,Chicago,IL,46179,Jennifer Taylor,(695) 757-2544,5944
+20,ElectroWorld Plaza,San Francisco,CA,21349,Lisa Taylor,286.222.7186,6492
+21,Tech Central Center,new york,NY,34032,Jennifer Martinez,(561) 261-5746,6253
+22,ElectroWorld Center,Los Angeles,CA,95592,Mike Bdown,518.706.3159,4184
+23,TechMart Store,Austin,TX,29191,Robert Johnson,(994) 450-6527,3353
+24,ElectroWorld Downtown,colUMBUS,OH,17909,James Wilson,(233) 279-6293,6932
+25,Tech Central Center,Washington,DC,95407,John Martinez,3399269576,3526
+26,Tech Central Store,Los Angeles,CA,72601,Lisa Brown,6327437482,6427
+27,TechMart Store,Jacksonville,FL,38104,Robert Lee,2959817411,7564
+28,TechMart Plaza,PHILADELPHIA,PA,15501,Maria Davis,682-400-1883,7304
+29,TechMart Plaza,Charlotte,NC,35910,,(399) 833-1164,7937
+30,TechMart Downtown,Phoenix,AZ,54733,Robert Brown,607-240-8903,3059
+31,Circuit Plus Plaza,PHILADELPHIA,PA,74544,David Lee,5348688354,7287
+32,Byte Bazaar Store,Seattle,WA,90746,Mike Johnson,436-372-8566,4871
+33,TechMart Plaza,seattle,WA,32821,Mike Taylor,,7709
+34,Circuit Plus Mall,Charlotte,NC,52988,David Smith,(314) 503-5076,7511
+35,Gadget Galaxy Plaza,San Jose,CA,48225,Jennifer Johnson,,5550
+36,Tech Central Plaza,Jacksonville,FL,69575,JamesuSmith,,5208
+37,ElectroWorld Center,Columbus,OH,63882,Amanda Lee,447.689.6740,5944
+38,Circuit Plus Downtown,Jacksonville,FL,46718,Lisa Lee,4497529074,5956
+39,TechMart Center,lOS aNGeLes,CA,70918,John Taylor,795.255.4084,3946
+40,Byte Bazaar Mall,Charlotte,NC,22450,Sarah Davis,984-571-9197,3019
+41,ElectroWorld Mall,San Jose,CA,40995,Sarah Garcia,889.630.7889,5167
+42,TechMart Downtown,New York,NY,20930,David Martinez,2312924275,4710
+43,ElectroWorld Downtown,Austin,TX,66987,Mike Brown,(592) 255-4392,3632
+44,Circuit Plus Plaza,Fort Worth,TX,27098,Robert Martinez,432.436.2916,6105
+45,Digital Hub Downtown,Houston,TX,82054,Mike Davis,3072072045,6894
+46,Circuit Plus Center,Chicago,IL,25869,,5025248620,5048
+47,Digital Hub Downtown,Los Angeles,CA,89131,Amanda Garcia,(229) 767-2205,7898
+48,TechMart Plaza,New York,NY,64141,Maria Davis,,6417
+49,Digital Hub Store,San Diego,CA,58376,Sarah Rodriguez,(642) 444-6922,4491
+50,TechMart Mall,Dallas,TX,95479,John Brown,921-390-9638,6083
+51,TechMart Downtown,San Francisco,CA,62016,Robert Garcia,960-633-1355,4380
+52,Tech Central Mall,San Jose,CA,35332,Lisa Rodriguez,6506545711,3664
+53,Tech Central Downtown,San Jose,CA,58130,Maria Johnson,(710) 545-4139,4238
+54,Circuit Plus Center,Phoenix,AZ,99426,Amanda Taylor,705.910.6699,4337
+55,TechMart Plaza,ForT wORTh,TX,79064,Maria Lee,8399209586,7872
+56,Gadget Galaxy Store,HOUSTOn,TX,42672,Sarah Rodriguez,308.524.2856,3766
+57,Digital Hub Mall,Chicago,IL,44484,Sarvh Brown,,5553
+58,Digital Hub Center,Jacksonville,FL,67619,Jennifer Johnson,888-408-8269,3609
+59,Byte Bazaar Plaza,San FRanCIsCo,CA,22112,Amanda Smith,898.619.7591,7891
+60,Digital Hub Plaza,Austin,TX,95806,John Lee,(560) 687-1080,4573
+61,TechMart Downtown,DALLAs,TX,95135,Sarah Rodriguez,6122918561,3236
+62,TechMart Mall,fort worth,TX,95229,John Johnson,306-888-3059,6702
+63,Tech Central Mall,San Antonio,TX,21858,James Johnson,6653661485,5002
+64,Gadget Galaxy Store,Austin,TX,59896,Lisa Martinez,465.212.1502,3521
+65,TechMart Plaza,Denver,CO,48111,Miee Martinez,940-258-8171,7529
+66,Byte Bazaar Plaza,Phoenix,AZ,19846,Sarah Martinez,4864105443,4413
+67,Circuit Plus Downtown,san jose,CA,26004,David Rodriguez,524-498-7484,6575
+68,Digital Hub Store,Phoenix,AZ,29117,Mike Davis,263-859-7970,5407
+69,Circuit Plus Downtown,PHOENIX,AZ,20385,,467.609.1898,4837
+70,Byte Bazaar Store,Indianapolis,IN,55574,Sarah Garcia,828.352.4900,5286
+71,Gadget Galaxy Plaza,Columbus,OH,29249,Sarah Rodriguez,(493) 634-5212,5660
+72,Byte Bazaar Mall,SAN ANTONIO,TX,22917,,,6523
+73,Byte Bazaar Plaza,Los Angeles,CA,94616,David Johnson,298.907.4492,6897
+74,ElectroWorld Plaza,HOUSTON,TX,93986,Robert Davis,8473071194,7066
+75,Tech Central Downtown,Seattle,WA,93751,Maria Lee,638.790.6263,6709
+76,TechMart Downtown,Fort Worth,TX,83063,James Davis,(214) 480-2744,5643
+77,Circuit Plus Plaza,Dallas,TX,74022,David Rodriguez,446-443-5382,4825
+78,Circuit Plus Store,Jacksonville,FL,71446,Jennifer Martinez,,3282
+79,Circuit Plus Center,HOUSTON,TX,75793,Lisa Brown,5714472253,6962
+80,TechMart Plaza,Austin,TX,10537,Amanda Davis,6852182353,3946
+81,Digital Hub Store,Indianapolis,IN,62144,James Taylor,913.658.5401,3146
+82,Digital Hub Mall,WASHINGTON,DC,84011,John Garcia,(941) 872-6804,3266
+83,Digital Hub Center,Washington,DC,84778,Mike Lee,269-743-5372,6661
+84,Gadget Galaxy Center,Phoenix,AZ,76234,John Martinez,(410) 958-3816,5359
+85,Gadget Galaxy Downtown,Chicago,IL,21846,Amanda Garcia,4752367246,4454
+86,Tech Central Store,San Francisco,CA,13398,James Lee,953-963-1883,6225
+87,Byte Bazaar Mall,Indianapolis,IN,21669,Sarah Brown,8833208542,7772
+88,Tech Central Mall,Austin,TX,82667,Mike Brown,414-447-2332,4518
+89,Gadget Galaxy Center,Austin,TX,75322,Mike Garcia,(202) 906-4509,7252
+90,Byte Bazaar Center,Jacksonville,FL,26159,Robert Brown,(905) 671-2902,5139
+91,ElectroWorld Plaza,Chicago,IL,32867,Maria Rodriguez,393-347-4302,5584
+92,ElectroWorld Center,San Francisco,CA,43342,Mike Johnson,8925163474,3097
+93,Digital Hub Mall,Washington,DC,14546,Maria Taylor,4446925274,3916
+94,Circuit Plus Store,jacksonville,FL,69682,Sarah Taylor,925-831-5710,4175
+95,TechMart Plaza,Austin,TX,84262,Mike Garcsa,4318561035,7707
+96,Digital Hub Store,jACksONvillE,FL,74447,Maria Taylor,9238214665,6238
+97,Circuit Plus Mall,San Jose,CA,74036,Jennifer Rodriguez,799.556.8435,4220
+98,Tech Central Downtown,San Diego,CA,65348,Sarah Brown,(796) 352-2393,4960
+99,TechMart Downtown,Austin,TX,96468,Sarah Davis,8714121831,3875
+100,Gadget Galaxy Plaza,New York,NY,34605,Lisa Smith,382-466-7635,7724
+101,Tech Central Plaza,dAlLas,TX,23577,Mike Davis,3429463066,4485
+102,Byte Bazaar Mall,San Diego,CA,14375,James Rodriguez,455-736-6271,6887
+103,Byte Bazaar Store,Los Angeles,CA,49899,Jennifer Taylor,307.454.8864,3097
+104,Digital Hub Store,Indianapolis,IN,67620,James Davis,691-832-3776,4014
+105,TechMart Center,San Diego,CA,82599,Mike Brown,584-865-1886,7225
+106,Tech Central Store,New York,NY,37412,,581-309-4799,3610
+107,Byte Bazaar Store,Charlotte,NC,49530,David Taylor,757.772.5036,7426
+108,ElectroWorld Center,New York,NY,93617,David Rodriguez,,4010
+109,ElectroWorld Mall,Houston,TX,68377,,788-472-7482,4384
+110,Byte Bazaar Plaza,sAN jOse,CA,51046,David Smith,6506991249,3127
+111,ElectroWorld Plaza,Austin,TX,52193,Jazes Lee,3334095322,7520
+112,Circuit Plus Downtown,HOUSTON,TX,77000,John Lee,3837784806,7239
+113,TechMart Mall,Austin,TX,80115,David Rodriguez,692.805.3719,5790
+114,Gadget Galaxy Plaza,indianapolis,IN,38728,Maria Johnson,580.636.5829,3821
+115,Byte Bazaar Mall,Austin,TX,38359,John Rodriguez,(990) 216-7247,6366
+116,Circuit Plus Center,Columbus,OH,17976,Robert Davis,9834382484,3818
+117,Byte Bazaar Downtown,denver,CO,66459,Sarah Johnson,804.540.6520,4804
+118,Tech Central Mall,New York,NY,74235,Jennifer Johnson,394.461.1935,4887
+119,Gadget Galaxy Store,San Francisco,CA,20115,Maria Smith,9924208956,7687
+120,TechMart Center,san antonio,TX,22782,James Taylor,3402521238,5349
+121,Tech Central Mall,JACKSONVILLE,FL,15909,Maria Brown,298-600-3990,5214
+122,Circuit Plus Plaza,Charlotte,NC,26643,David Martinez,(772) 476-8834,4997
+123,Digital Hub Plaza,Phoenix,AZ,17945,Robert Garcia,3377891394,5746
+124,Gadget Galaxy Center,San Diego,CA,91824,Sarah Brown,(224) 661-3603,3280
+125,Digital Hub Center,Washington,DC,81923,Aaanda Smith,(439) 521-6256,3091
+126,TechMart Store,Seattle,WA,89231,Robert Lee,965-469-5549,5636
+127,Digital Hub Center,Columbus,OH,80599,Sarah Rodriguez,469-501-4038,3275
+128,Digital Hub Downtown,Austin,TX,93341,Lisa Johnson,(578) 907-6338,6439
+129,Byte Bazaar Plaza,San Francisco,CA,11260,Amanda Brown,249.319.7448,7083
+130,Tech Central Store,Austin,TX,99070,Jennifer Smith,224.273.4671,5109
+131,Digital Hub Downtown,Chicago,IL,55759,James Smith,5968458843,3156
+132,TechMart Plaza,Denver,CO,45621,Robert Garcia,516.731.5216,3045
+133,TechMart Downtown,Los Angeles,CA,48508,John Smiuh,4999307755,5087
+134,Digital Hub Store,Jacksonville,FL,70550,Robert Lee,416.502.9773,6610
+135,ElectroWorld Plaza,Jacksonville,FL,63252,Joho Wilson,764.794.3326,5310
+136,Gadget Galaxy Mall,Fort Worth,TX,51452,Maria Martinez,261.285.4152,7344
+137,Circuit Plus Center,Los Angeles,CA,88962,Lisa Johnson,291.719.2836,4397
+138,Byte Bazaar Center,Houston,TX,56255,,2617702925,6015
+139,Digital Hub Store,Denver,CO,12948,David Davis,311.546.1352,6597
+140,Byte Bazaar Center,Chicago,IL,43649,Sarah Martinez,900.481.8881,6966
+141,ElectroWorld Downtown,FORT WORTH,TX,92030,John Davis,995-360-5055,3996
+142,Gadget Galaxy Center,DENVER,CO,71841,John Brown,570-514-7156,3816
+143,Tech Central Plaza,Columbus,OH,48341,David Martinez,8076295634,5993
+144,Tech Central Mall,indianapolis,IN,42937,David Johnson,8807554734,4517
+145,Byte Bazaar Downtown,Indianapolis,IN,21536,,847.330.5454,5285
+146,Circuit Plus Store,San Francisco,CA,30593,Amanda Rodriguez,9669346318,7707
+147,Circuit Plus Plaza,CHICAGO,IL,49234,James Taylor,5132201081,7705
+148,Gadget Galaxy Plaza,San Jose,CA,81357,David Martinez,(440) 793-3534,5369
+149,Circuit Plus Store,Seattle,WA,74793,James Smith,(859) 688-4996,6919
+150,Circuit Plus Center,Fort Worth,TX,64796,David Taylor,681.410.8418,7351
+151,Digital Hub Mall,Los Angeles,CA,45938,Mike Garcia,314-776-2632,7407
+152,TechMart Center,Charlotte,NC,26619,James Taylor,6575138234,6565
+153,Gadget Galaxy Center,ChARlotte,NC,62465,John Taylfr,283-802-2974,7926
+154,Digital Hub Mall,San Antonio,TX,59879,David Brown,5507904450,3927
+155,Gadget Galaxy Store,CHARLOTTE,NC,75040,John Lee,563-630-8331,5609
+156,TechMart Downtown,Denver,CO,92359,Lisa Martinez,(951) 417-7810,6972
+157,Circuit Plus Plaza,Los Angeles,CA,46368,Maria Rodriguez,,3278
+158,Byte Bazaar Center,Jacksonville,FL,71350,John Brown,573.967.1299,3700
+159,Digital Hub Plaza,Jacksonville,FL,43560,Amanda Wilson,2368559818,5627
+160,Byte Bazaar Plaza,Charlotte,NC,27325,Lisa Martinez,(845) 421-9038,5116
+161,Circuit Plus Store,Dallas,TX,45269,Lisa Garcia,950-544-8756,6197
+162,ElectroWorld Mall,COLUMBUS,OH,54336,David Brown,203.925.6471,3216
+163,Digital Hub Mall,Denver,CO,11292,Maria Brown,6819518702,4071
+164,Circuit Plus Mall,Indianapolis,IN,72233,Robert Taylor,534.888.9315,7557
+165,TechMart Store,saN FRAnciSco,CA,86161,David Brown,9538607985,6302
+166,ElectroWorld Center,New York,NY,65531,Amanda Lee,231.851.4070,6806
+167,Circuit Plus Plaza,Columbus,OH,44629,James Brown,856-988-5677,4610
+168,TechMart Downtown,JACKSONVILLE,FL,73169,Amanda Martinez,(305) 642-6814,4834
+169,Gadget Galaxy Center,San Francisco,CA,99228,James Wilson,3424849044,3869
+170,Digital Hub Store,Columbus,OH,18471,Amanda Johnson,(598) 397-8017,7767
+171,TechMart Center,AUSTIN,TX,32754,Lisa Taylor,,3811
+172,Tech Central Downtown,Fort Worth,TX,55702,Robert Taylor,(687) 742-2015,6935
+173,Tech Central Mall,WASHINGTON,DC,37283,John Rodriguez,,7291
+174,ElectroWorld Mall,Chicago,IL,50353,Amanda Smith,3444138869,5454
+175,ElectroWorld Center,San Diego,CA,85263,Mike Wilson,8384882600,7523
+176,TechMart Center,NEW YORK,NY,98177,Amanda Garcia,825-827-2930,3966
+177,Tech Central Plaza,Philadelphia,PA,65119,David Szith,4532692752,7443
+178,Tech Central Center,Phoenix,AZ,88584,Sarah Wilson,(645) 565-6716,3785
+179,Circuit Plus Mall,CHICAGO,IL,13603,Jennifer Davis,7769671975,6010
+180,Gadget Galaxy Center,WASHINGTON,DC,99125,Robert Taylor,(459) 357-4552,7701
+181,Byte Bazaar Mall,San Jose,CA,83088,Jennifer Rodriguez,565-892-5702,4302
+182,Tech Central Plaza,Indianapolis,IN,60450,Jennifer Rodriguez,(936) 690-4953,5510
+183,Circuit Plus Plaza,SEATTLE,WA,17039,Jennifer Smifh,(948) 383-8349,6890
+184,Circuit Plus Downtown,Phoenix,AZ,69499,Amanda Davis,(276) 610-3594,5930
+185,Byte Bazaar Plaza,Los Angeles,CA,56202,Jennifer Brown,(634) 654-3386,5276
+186,Circuit Plus Store,San Jose,CA,42254,,(604) 771-8559,6992
+187,ElectroWorld Store,denver,CO,97295,James Taylor,,4404
+188,Gadget Galaxy Center,Indianapolis,IN,31724,James Rodriguez,6914639156,7410
+189,Tech Central Downtown,Fort Worth,TX,16816,David Smith,653-588-3709,7889
+190,Byte Bazaar Store,fort worth,TX,59925,Lisa Brown,967-488-2643,5594
+191,ElectroWorld Downtown,San Francisco,CA,97257,,344-218-5680,3165
+192,TechMart Downtown,Dallas,TX,70318,,270-337-5584,5042
+193,Gadget Galaxy Downtown,San Diego,CA,33597,Robert Garcia,648-741-2633,5384
+194,Gadget Galaxy Mall,Washington,DC,56871,Lisa Smith,280.796.4432,6031
+195,TechMart Downtown,San Antonio,TX,13978,Sarah Garcia,(723) 509-7051,6241
+196,Byte Bazaar Mall,Charlotte,NC,22009,Jennifer Rodriguez,(258) 911-1758,3537
+197,Digital Hub Store,Charlotte,NC,34976,Sarah Rodriguez,(568) 624-1454,7093
+198,TechMart Mall,San Diego,CA,23586,Maria Davis,6644184867,7878
+199,Byte Bazaar Downtown,SAN FRANCISCO,CA,20934,Jobn Johnson,876-496-3814,6389
+200,TechMart Store,PHILADELPHIA,PA,90816,Mike Brown,9438935277,3127

@@ -1,0 +1,51 @@
+product_id,product_name,category,brand,model,cost,retail_price
+101,Dell Dell-1531 Camera,cAMeRAs,Dell,Dell-1531,517.65,1002.92
+102,Dell Dell-5962 Headphones,headphones,Dell,Dell-5962,1392.06,2196.09
+103,Lenovo Lenovo-2689 Tablet,TAblEtS,Lenovo,Lenovo-2689,1471.98,2126.98
+104,Microsoft Microsoft-1906 Headphones,headphones,Microsoft,Microsoft-1906,1173.43,2572.05
+105,Microsoft Microsoft-4312 Camera,cameras,Microsoft,Microsoft-4312,589.2,1313.25
+106,LG LG-8738 Camera,cameras,LG,LG-8738,504.96,1201.25
+107,LG LG-7487 Phone,smartphones,LG,,1496.42,2100.02
+108,Samsung Samsung-7608 Tablet,tablets,Samsung,Samsung-7608,1378.53,2595.71
+109,HP HP-8711 Accessory,accessories,HP,HP-8711,,1810.29
+110,Lenovo Lenovo-4118 Tablet,tablets,Lenovo,Lenovo-4118,724.35,1753.86
+111,Apple Apple-8681 Headphones,headphones,Apple,,710.7,1389.67
+112,Sony Sony-7304 Headphones,HeADPHONes,Soiy,Sony-7304,647.28,1255.71
+113,ASUS ASUS-6339 Accessory,accessories,ASUS,ASUS-6339,1398.4,3452.52
+114,Dell Dell-5545 Phone,smartphones,Dell,Dell-5545,1494.13,3078.34
+115,Google Google-7549 Accessory,ACCESSORIES,Google,Google-7549,277.76,553.5
+116,Samsung Samsung-1282 Phone,SMARTPHONES,Samsung,Samsung-1282,1397.17,2788.47
+117,Google Google-7631 Tablet,tablets,Google,Google-7631,565.75,1008.86
+118,HP HP-5745 Tablet,tablets,HP,HP-5745,609.43,743.75
+119,Samsung Samsung-6754 Watch,smarTWatcHEs,Samsung,Samsung-6754,,905.05
+120,Lenovo Lenovo-6234 Accessory,accessories,Lenovo,Lenovo-6234,344.78,660.77
+121,Google Google-5554 Accessory,accesSorIEs,Google,Google-5554,1212.24,1952.25
+122,LG LG-8542 Laptop,LAPTOPS,LG,LG-8542,1022.36,2532.27
+123,Apple Apple-9107 Watch,sMArtwATCheS,Apple,Apple-9107,,849.35
+124,ASUS ASUS-1036 Headphones,hEADPHONeS,ASUS,ASUS-1036,578.62,1252.22
+125,LG LG-8818 Camera,CAMERAS,LG,LG-8818,255.81,480.42
+126,Apple Apple-8429 Camera,cameras,Apple,Apple-8429,1124.1,2771.88
+127,Samsung Samsung-4111 Camera,cameras,Samsung,Samsung-4111,1285.48,2225.64
+128,Lenovo Lenovo-3976 Gaming Device,gaming,Lenovo,Lenovo-3976,,196.85
+129,HP HP-7359 Laptop,LAPTOPS,HP,HP-7359,843.89,1619.11
+130,Google Google-8921 Phone,smartphones,Google,,1304.33,2448.1
+131,Microsoft Microsoft-8369 Camera,cameras,Microsoft,Microsoft-8369,875.29,1976.83
+132,Samsung Samsung-5731 Tablet,tablets,Samsung,Samsung-5731,1468.86,3147.12
+133,Dell Dell-2383 Tablet,tablets,Dell,,372.91,497.63
+134,Apple Apple-7981 Headphones,headphones,Apple,Apple-7981,,2029.81
+135,ASUS ASUS-4534 Camera,cameras,ASUS,ASUS-4534,98.34,189.51
+136,Sony Sony-9452 Headphones,headphones,Sony,Sony-9452,1396.85,2445.05
+137,Microsoft Microsoft-9777 Tablet,tablets,Microsoft,Microsoft-9777,622.27,1018.51
+138,Apple Apple-7538 Gaming Device,gaming,Apple,Apple-7538,738.46,1242.69
+139,LG LG-6828 Camera,cameras,LG,LG-6828,700.91,1062.98
+140,Dell Dell-2646 Camera,cameras,Dell,Dell-2646,1225.78,1978.39
+141,Lenovo Lenovo-3143 Accessory,accessories,Lenovo,Lenovo-3143,563.0,684.34
+142,Google Google-6377 Phone,smartphones,Google,Google-6377,1048.25,2352.26
+143,Apple Apple-9856 Laptop,laptops,Apple,,1372.32,3084.57
+144,Google Google-4460 Accessory,accessories,Google,Google-4460,546.79,1014.3
+145,Lenovo Lenovo-3440 Camera,cameras,Lenovo,Lenovo-3440,117.37,144.09
+146,Samsung Samsung-1268 Watch,smartwatches,Samsung,Samsung-1268,1199.81,1573.36
+147,Lenovo Lenovo-5963 Phone,smartphones,Lenovo,Lenovo-5963,890.79,1204.37
+148,Apple Apple-9568 Gaming Device,gaming,Apple,Apple-9568,1023.12,1797.17
+149,Samsung Samsung-6624 Laptop,LAPTOPS,Samsung,Samsung-6624,,1960.17
+150,Samsung Samsung-4784 Gaming Device,gaming,Samsung,Samsung-4784,989.46,1208.76
